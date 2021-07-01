@@ -23,28 +23,11 @@ To quickly try out PageTour, use LocalStorageRepository. It uses browser local s
     ...
     const options = {};
     
-### Import and initialize the repository or implement the IPageTourRepository interface
-1. LocalStorageRepository
+### Import and initialize the LocalStorageRepository
 
-	    import { LocalStorageRepository } from 'pagetour-sdk.local';
-	    ...
-	    this.repository = new LocalStorageRespository();
-	    
-2. HttpRepository
-
-	    import { HttpRepository } from 'pagetour-sdk.http';
-	    ...
-	    /** 
-	    HttpRepository takes a configuration object containing 
-	    baseUrl of the API to be called for storing and retrieving tours.
-	    Additionlly getEndpoint, putEndpoint, postEndpoint and deleteEnedpoints
-	    can be provided. 
-	    */
-	    import { HttpRepository } from 'pagetour-sdk.http';
-	    ...
-	    this.repository = new HttpRepository({baseUr:'https://api-baseUrl.com/'});
-	
-3. Implement the interface: Refer to the docs for implementing the interface.	    
+    import { LocalStorageRepository } from 'pagetour-sdk.local';
+    ...
+    this.repository = new LocalStorageRespository();	    
 
 ### Initialize PageTour and get its instance
 
