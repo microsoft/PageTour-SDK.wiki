@@ -1,4 +1,4 @@
-# Quickly setup PageTour SDK in your project and try out its features
+Quickly setup PageTour SDK in your project and try out its features
 
 ## Installation
 
