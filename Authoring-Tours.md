@@ -1,0 +1,1 @@
+The Authoring experience provides various options for controlling how tour steps interact with the web page.
