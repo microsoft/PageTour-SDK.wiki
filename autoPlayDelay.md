@@ -1,1 +1,0 @@
-autoPlayDelay - configuring this option will set option for the auto Playing pagetours and interactive guides
