@@ -1,7 +1,3 @@
-
-
-
-
 The Authoring experience provides various options for controlling how tour steps interact with the web page. Authors can create 4 types of tours i.e. **Page tour, Interactive Tour, System Announcement and Smart Tip**.
 
 Sharing the steps to author these tours:
@@ -15,8 +11,7 @@ Below steps will be same for all the tours.
 
 ![](https://fxpsitstoragenew.z13.web.core.windows.net/AuthoringScreenshots/AddTour.jpg)
 
-## Page tour
-## Interactive Guide
+## Page tour and Interactive Guide
 
 If tour type is **Page tour** or **Interactive Guide**, The authoring experience remains same. Only the rendering changes:
 
